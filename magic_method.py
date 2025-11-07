@@ -8,7 +8,7 @@ class Book:
         self.auther=auther
         self.num_pages=num_pages
     def __str__(self):
-        return f"{self.title} by {self.auther}"
+        return f"{self.title} by {self.auther} has {self.num_pages} pages"
     def __eq__(self,other):
         return self.title == other.title and self.auther == other.auther
     def __lt__(self, other):
@@ -30,4 +30,4 @@ class Book:
 book1=Book("the life","fen",60)
 book2=Book("the life","fen",50)
 book3=Book("the life habbit","fenu",40)
-print(book1['titl'])
+print(book1)
